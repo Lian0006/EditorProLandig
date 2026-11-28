@@ -1,0 +1,13 @@
+# Forzar HTTPS y quitar www
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://editorprostudio.com%{REQUEST_URI} [L,R=301]
+
+# Cache de fuentes e iconos
+<IfModule mod_headers.c>
+  <FilesMatch "\.(woff2|ico|svg|png)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+AddType font/woff2 .woff2
