@@ -4,8 +4,8 @@
 window.EDITOR_PRO = {
   // WhatsApp de ventas (solo números, con indicativo del país)
   whatsapp: "573002607250",
-  // Mensaje que se envía al tocar "Comprar" ({nombre} se reemplaza por el nombre del cliente)
-  mensaje: "¡Hola! Soy {nombre}. Quiero comprar el Mega Pack Editor Pro por $39.900 COP. ¿Cómo puedo hacer el pago?",
+  // Mensaje que se envía al tocar "Comprar"
+  mensaje: "¡Hola! Quiero comprar el Mega Pack Editor Pro por $39.900 COP. ¿Cómo puedo hacer el pago?",
   // Link de la comunidad Editor Pro
   comunidad: "https://chat.whatsapp.com/Bp0vtUn25yyEdZi78uRp0c",
 
